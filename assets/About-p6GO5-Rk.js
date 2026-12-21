@@ -1,0 +1,1 @@
+import{_ as e}from"./_plugin-vue_export-helper-DlAUqK2U.js";import{c as o,b as s,o as r}from"./index-B8zrE02_.js";const c={},a={class:"h-[90vh] w-full p-5"};function n(l,t){return r(),o("div",a,[...t[0]||(t[0]=[s("h2",{class:"text-2xl font-bold"},"This is the about View",-1)])])}const _=e(c,[["render",n]]);export{_ as default};
